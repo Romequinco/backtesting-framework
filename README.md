@@ -8,7 +8,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
 ![Estado](https://img.shields.io/badge/estado-entregado-2B6CB0)
 
-Máster MIAX · Diseño de Algoritmos de Inversión y Backtesting Avanzado · Febrero 2026<br>
+Máster MIAX · Diseño de Algoritmos de Inversión y Backtesting Avanzado<br>
 Óscar Romero Quincoces
 
 [**Comparativa y métricas**](notebooks/05_Comparativa_Metricas.ipynb) · [**Motor de backtesting**](notebooks/04_Ejecucion_Costes.ipynb) · [Enunciado (PDF)](docs/Tarea.%20Dise%C3%B1o%20de%20algoritmos%20y%20Backtesting%20Avanzado.pdf)
